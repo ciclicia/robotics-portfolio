@@ -1,0 +1,46 @@
+# Local CAD development clutter
+*.SLDPRT
+*.SLDASM
+*.SLDDRW
+*.sldprt
+*.sldasm
+*.slddrw
+*.MFC
+*.LOG
+*.gsz
+*.DF1
+*.DF2
+*.PCG
+PerformanceLog.txt
+
+# Vendor / downloaded component bundles
+_pcs_.appdata/
+达盛舵机资料/
+COTS/
+
+# Raw CAD development folders kept local; portfolio pages reference exported images/docs.
+CHASSIS/
+Drive/
+舱内/
+铲/
+工程/
+
+# Local Python / CadQuery dependencies
+grain_screw_concept/_cadquery_deps/
+__pycache__/
+*.pyc
+
+# Archives and temporary exports
+*.zip
+*.rar
+*.7z
+*.tmp
+*.bak
+
+# Loose root-level CAD exports; keep curated exports inside documented project folders.
+/*.STEP
+/*.step
+/*.STP
+/*.stp
+
+# Portfolio-friendly neutral CAD exports remain trackable unless they live in ignored raw folders.
