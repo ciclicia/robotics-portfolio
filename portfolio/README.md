@@ -9,7 +9,7 @@ This folder contains public-safe project pages. Each page is written as a portfo
 | Project | Status | Focus |
 | --- | --- | --- |
 | [Granary Inspection Robot](granary-inspection-robot/README.md) / [粮仓巡检机器人](granary-inspection-robot/README.md) | Prototype validated; competition ongoing / 首版已验证，赛事进行中 | Screw propulsion, drivetrain, AI-assisted CAD; drivetrain diagram only |
-| [Plotter](plotter/README.md) / [绘图仪](plotter/README.md) | Secondary development in progress / 二次开发中 | Open-source reproduction, motion system, interface redesign |
+| [Plotter](plotter/README.md) / [绘图仪](plotter/README.md) | Secondary development in progress / 二次开发中 | Publicly shared DIY design reproduction, motion system, interface redesign |
 | [3D Printer](3d-printer/README.md) / [3D 打印机](3d-printer/README.md) | Needs cleanup / 待整理 | Machine building, calibration, manufacturing workflow |
 | [AI CAD Agent Experiments](ai-cad-agent/README.md) / [AI CAD Agent 实验](ai-cad-agent/README.md) | Early exploration / 早期探索 | LLM-assisted CAD, parametric geometry, manufacturing reports |
 
