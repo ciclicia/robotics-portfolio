@@ -8,8 +8,8 @@ This folder contains public-safe project pages. Each page is written as a portfo
 
 | Project | Status | Focus |
 | --- | --- | --- |
-| [Granary Inspection Robot](granary-inspection-robot/README.md) / [粮仓巡检机器人](granary-inspection-robot/README.md) | Prototype documented / 原型已整理 | Screw propulsion, drivetrain, AI-assisted CAD |
-| [Plotter](plotter/README.md) / [绘图仪](plotter/README.md) | Needs cleanup / 待整理 | Open-source replication, motion system, planned mechanical mods |
+| [Granary Inspection Robot](granary-inspection-robot/README.md) / [粮仓巡检机器人](granary-inspection-robot/README.md) | Prototype validated; competition ongoing / 首版已验证，赛事进行中 | Screw propulsion, drivetrain, AI-assisted CAD; drivetrain diagram only |
+| [Plotter](plotter/README.md) / [绘图仪](plotter/README.md) | Secondary development in progress / 二次开发中 | Open-source reproduction, motion system, interface redesign |
 | [3D Printer](3d-printer/README.md) / [3D 打印机](3d-printer/README.md) | Needs cleanup / 待整理 | Machine building, calibration, manufacturing workflow |
 | [AI CAD Agent Experiments](ai-cad-agent/README.md) / [AI CAD Agent 实验](ai-cad-agent/README.md) | Early exploration / 早期探索 | LLM-assisted CAD, parametric geometry, manufacturing reports |
 
@@ -18,8 +18,8 @@ This folder contains public-safe project pages. Each page is written as a portfo
 | Project | Status | Publication Rule |
 | --- | --- | --- |
 | [CL Competition Robot](cl-competition-robot/README.md) / [CL 竞赛机器人](cl-competition-robot/README.md) | WIP, pre-competition / 未完赛 | Role/process only, no key geometry |
-| [RC26 Leg Module](rc26-leg-module/README.md) / [RC26 腿部结构](rc26-leg-module/README.md) | WIP, pre-competition / 未完赛 | Leg role only, no final mechanism details |
-| [RoboMaster / RM](robomaster-rm/README.md) / [RoboMaster / RM](robomaster-rm/README.md) | Needs selective reconstruction / 待选择性复盘 | Credit open-source references and team ownership |
+| [RC26 Leg Module](rc26-leg-module/README.md) / [RC26 腿部结构](rc26-leg-module/README.md) | WIP, pre-competition / 未完赛 | Process and contribution only; no final geometry |
+| [RoboMaster / RM](robomaster-rm/README.md) / [RoboMaster / RM](robomaster-rm/README.md) | Contribution record published / 贡献记录已整理 | Hero chassis, DFM and contribution boundary |
 | [Robocon](robocon/README.md) / [Robocon](robocon/README.md) | Needs selective reconstruction / 待选择性复盘 | Focus on role, mechanism, fabrication, competition result |
 
 ## How I Publish Hardware Work | 硬件项目公开原则

@@ -30,8 +30,6 @@ The robot uses a left-right symmetric four-screw propulsion layout. Each side ha
 
 机器人采用左右对称四螺杆推进布局。每侧前后串联两根螺杆。双减速直流电机通过中间轴与梅花联轴器驱动 T 型齿轮箱，再由齿轮箱换向并分配动力到左右螺杆组。
 
-![Assembly layout](../../装配图.png)
-
 Key modules | 关键模块：
 
 - Q235 galvanized sheet-metal cabin as the main load-bearing body | Q235 热镀锌钣金机舱作为主承力结构
@@ -93,15 +91,11 @@ The screw module is the core mechanism. Early concepts were difficult to model d
 | Section shape / 截面形状 | parabolic blade, thicker root / 抛物线叶片，根部更厚 |
 | Export format / 输出格式 | STEP / STL / CSV control points |
 
-![Printed screw modules](../../展示/IMG_20260707_222910.jpg)
-
 ## Mechanical Packaging | 机械封装
 
 The cabin is a folded sheet-metal structure with 3D-printed fairings and side flow blocks. Internal space is used for the motor system, battery, power electronics, controller, camera, and vibration motor.
 
 机舱采用折弯钣金结构，并配合 3D 打印整流罩和侧向垫块。内部空间用于安装电机系统、电池、分电、控制器、相机和振动电机。
-
-![Internal packaging](../../展示/IMG_20260707_222940.jpg)
 
 Packaging considerations | 封装考虑：
 
@@ -158,9 +152,7 @@ This is not a full CAD agent yet, but it is a practical first step toward AI-ass
 | Asset | Path |
 | --- | --- |
 | Main design notes / 主要设计说明 | `../../机械设计文档.txt` |
-| Assembly diagram / 装配图 | `../../装配图.png` |
 | Power transmission diagram / 动力传输图 | `../../T型动力传输方框图.png` |
-| Prototype photos / 原型照片 | `../../展示/` |
 | Screw generator / 螺杆生成器 | `../../grain_screw_concept/` |
 | Generated STEP concept / 生成 STEP 概念件 | `../../grain_screw_concept/grain_screw_concept_v3.step` |
 

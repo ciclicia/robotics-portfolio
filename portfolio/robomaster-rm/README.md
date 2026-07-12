@@ -1,38 +1,31 @@
-# RoboMaster / RM
+# RoboMaster Hero Robot | 英雄机器人机械研发
 
-> Public-safe reconstruction page. Some older photos and files are incomplete, and parts of the design may be based on open-source references. This page should be honest about contribution boundaries.
->
-> 公开安全版复盘页。部分早期资料和照片不完整，且部分设计可能基于开源参考。本页应诚实标注贡献边界。
+**Period:** 2025.03-2026.01<br>
+**Team:** 沈阳化工大学“共心筑梦”战队<br>
+**Role:** Infantry mechanical member, later Hero Robot Lead
 
-## Summary | 项目概述
+![Hero robot chassis](../../assets/robomaster/hero-chassis.jpg)
 
-RoboMaster / RM experience is valuable because it shows real competition robotics work: mechanism design, fast iteration, manufacturing constraints, team integration, and field reliability.
+## My Contribution | 我的贡献
 
-RoboMaster / RM 经历的价值在于它是真实竞赛机器人项目：机构设计、快速迭代、制造约束、团队集成和赛场可靠性。
+- 步兵阶段参与发射机构零件优化、加工装配、调试和现场维护。
+- 英雄阶段负责研发安排，以及底盘传动、避震和模块化结构设计。
+- 主导整车机械装配、问题排查、验证和技术文档移交。
+- 对部分开源机构进行适配；公开材料中区分参考来源、个人修改与团队贡献。
 
-## Public Positioning | 公开定位
+## Engineering Result | 工程结果
 
-This project should not be presented as fully original if some modules were modified from open-source designs. A stronger and more credible positioning is:
+- 通过面向加工的结构修改，使关键 CNC 零件加工成本降低约 50%。
+- 完成可继续迭代的底盘方案和文档移交，方案在同一赛季后续参赛阶段继续沿用。
 
-如果部分模块来自开源改造，不应包装成完全原创。更可信的定位是：
+## Contribution Boundary | 贡献边界
 
-- I studied open-source designs. | 我研究了开源方案。
-- I adapted selected mechanisms to team constraints. | 我根据队伍约束做了适配。
-- I designed / modified specific parts. | 我设计或修改了具体零件。
-- I participated in manufacturing, assembly, and iteration. | 我参与了加工、装配和迭代。
+本人参与 RoboMaster 2026 赛季前期备赛，离队后未参加正式比赛。英雄机器人后来获得“RoboMaster 2026 机甲大师高校联盟赛机器人竞技奖 3V3 对抗赛－英雄机器人二等奖”。该结果仅用于说明方案延续和团队后续表现，不列作个人荣誉。
 
-## Sections To Rebuild | 待重建内容
+## Evidence To Add | 待补证据
 
-- Robot type and season | 机器人类型与赛季
-- My exact module contribution | 我的具体模块贡献
-- Open-source references used | 使用过的开源参考
-- CAD screenshots if available | 可用 CAD 截图
-- Manufacturing / assembly notes | 加工与装配记录
-- Lessons learned | 复盘经验
+- 关键 CNC 零件修改前后对比及成本依据
+- 底盘轴系、避震与模块接口的脱敏设计图
+- 装配、调试与验证记录
 
-## Why It Matters | 为什么有价值
-
-Even if the archive is incomplete, this project can still show practical engineering habits: reading existing solutions, modifying them responsibly, building parts, and learning from failure.
-
-即使资料不完整，它依然能展示真实工程习惯：阅读已有方案、负责任地改造、做出零件，并从失败中学习。
-
+[Back to portfolio](../../README.md)
