@@ -20,7 +20,7 @@ Mechanical engineering undergraduate building robots and productivity tools from
 | Project | Role | Evidence |
 |---|---|---|
 | [RoboMaster Hero Robot](portfolio/robomaster-rm/README.md) | Hero Robot Lead; chassis drivetrain, suspension, modular design and coordination | Reduced machining cost of a critical CNC part by about 50%; delivered a chassis architecture reused later in the same season |
-| [Robocon 25 Leg Module](portfolio/rc26-leg-module/README.md) | Deputy Team Lead; leg mechanism design | 40+ modeled parts per leg, 4 critical shaft assemblies and 3 structural iterations; competition ongoing |
+| [Robocon 25 Bionic Legged Robot](portfolio/robocon/README.md) | Deputy Team Lead; leg mechanism design | 40+ modeled parts per leg, 4 critical shaft assemblies and 3 structural iterations; competition ongoing |
 | [Granary Inspection Robot](portfolio/granary-inspection-robot/README.md) | Mechanical Design Lead | Completed mechanical design, fabrication, assembly and first-prototype validation about two weeks after design freeze |
 | [Three-axis Pen Plotter](portfolio/plotter/README.md) | Reproduction from a publicly shared DIY package; secondary development | First project integrating mechanics, electronics and motion control; interface redesign in progress |
 

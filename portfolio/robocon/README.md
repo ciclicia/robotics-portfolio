@@ -1,50 +1,42 @@
-# Robocon
+# Robocon 25 Bionic Legged Robot | 第 25 届 Robocon 仿生足式机器人
 
-> Public-safe reconstruction page. Add photos, role details, and competition result after confirming what can be shared.
->
-> 公开安全版复盘页。确认可公开内容后，再补充照片、角色细节和比赛结果。
+> Public-safe work in progress. The project still has an offline competition ahead; exact geometry, dimensions and team-owned modules remain private.
 
-## Summary | 项目概述
+**Period:** 2025.12-present<br>
+**Team:** 沈阳化工大学-仿生足式机器人挑战赛-2-队<br>
+**Role:** Deputy Team Lead; leg mechanism design
 
-Robocon is useful in the portfolio because it shows system-level robotics work under strict competition rules and deadlines.
+## Project Scope | 项目范围
 
-Robocon 在作品集中的价值是展示在明确规则和紧张周期下完成系统级机器人设计的经历。
+本项目是当前正在推进的 Robocon 仿生足式机器人项目，重点记录本人负责的腿部机械设计、制造约束和失效迭代过程。
 
-## What To Highlight | 建议突出内容
+## My Contribution | 我的贡献
 
-- Mechanism design under competition constraints | 竞赛约束下的机构设计
-- Manufacturing and assembly process | 加工与装配流程
-- Reliability issues and fixes | 可靠性问题与修复
-- Team collaboration | 团队协作
-- Competition result and what it proves | 比赛结果及其证明的能力
+- 负责同轴五连杆腿机构机械设计。
+- 完成单腿 40+ 个零部件建模、4 个关键轴系、装配设计及工程图输出。
+- 参与机械技术路线、研发计划、整机装配联调和新人培训。
+- 结合 CNC 与 FDM 工艺改善可制造性、装配效率和维护性。
 
-## Suggested Structure | 推荐整理结构
+## Failure-driven Iteration | 失效驱动迭代
 
-```text
-Problem / rule requirement
--> mechanism concept
--> CAD and prototype
--> manufacturing
--> testing
--> competition result
--> lessons learned
-```
+针对腿部连杆断裂开展失效分析，从载荷路径、局部应力、连接方式与加工装配约束回到 CAD，完成 3 轮结构迭代。这里展示的是工程闭环，不公开最终赛前机构细节。
 
 ```text
-赛题 / 规则需求
--> 机构概念
--> CAD 与原型
--> 加工
--> 测试
--> 比赛结果
--> 复盘
+Requirement -> mechanism concept -> CAD packaging -> fabrication
+-> assembly feedback -> failure analysis -> structural iteration
 ```
 
-## To Add Later | 后续补充
+## Publication Boundary | 公开边界
 
-- Your exact role | 你的具体角色
-- Robot photos | 机器人照片
-- CAD screenshots | CAD 截图
-- Short demo video | 简短演示视频
-- Award / result | 奖项或成绩
+赛前不公开完整 CAD、精确尺寸、最终机构截图、性能目标和队友负责的车身/控制模块。完赛后将在征得团队同意并补齐贡献者信息后，加入脱敏设计图、实物照片和测试复盘。
 
+## Previous Robocon Experience | 往届经历
+
+2025 年作为机械设计成员参与第 24 届 Robocon 马术机器人结构设计、加工制造和整机装配，随队获得：
+
+- 第二十四届全国大学生机器人大赛 ROBOCON 仿生足式机器人挑战赛障碍赛，国家三等奖
+- 第二十四届全国大学生机器人大赛 ROBOCON 仿生足式机器人挑战赛竞速赛，国家三等奖
+
+该经历在此作为进入当前仿生足式机器人项目的技术背景，不另拆成内容稀薄的独立项目页。
+
+[Back to portfolio](../../README.md)

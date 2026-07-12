@@ -17,10 +17,8 @@ This folder contains public-safe project pages. Each page is written as a portfo
 
 | Project | Status | Publication Rule |
 | --- | --- | --- |
-| [CL Competition Robot](cl-competition-robot/README.md) / [CL 竞赛机器人](cl-competition-robot/README.md) | WIP, pre-competition / 未完赛 | Role/process only, no key geometry |
-| [RC26 Leg Module](rc26-leg-module/README.md) / [RC26 腿部结构](rc26-leg-module/README.md) | WIP, pre-competition / 未完赛 | Process and contribution only; no final geometry |
+| [Robocon 25 Bionic Legged Robot](robocon/README.md) / [第 25 届 Robocon 仿生足式机器人](robocon/README.md) | WIP, pre-competition / 未完赛 | Deputy team lead, leg mechanism; process only, no final geometry |
 | [RoboMaster / RM](robomaster-rm/README.md) / [RoboMaster / RM](robomaster-rm/README.md) | Contribution record published / 贡献记录已整理 | Hero chassis, DFM and contribution boundary |
-| [Robocon](robocon/README.md) / [Robocon](robocon/README.md) | Needs selective reconstruction / 待选择性复盘 | Focus on role, mechanism, fabrication, competition result |
 
 ## How I Publish Hardware Work | 硬件项目公开原则
 
