@@ -1,29 +1,21 @@
 # Portfolio Index | 作品集索引
 
-This folder contains public-safe project pages. Each page is written as a portfolio layer, not a raw development dump.
+项目按**公开完成度、工程证据强度和本人贡献清晰度**排序，不针对某一家企业临时调整。
 
-本目录存放公开安全版项目页。每个页面都是作品集展示层，而不是原始开发目录的直接打包。
+| Priority | Project | Status | Strongest Evidence |
+|---:|---|---|---|
+| 1 | [RoboMaster Hero Robot](robomaster-rm/README.md) / [英雄机器人](robomaster-rm/README.md) | Contribution record published / 已整理 | Hero Robot Lead; chassis, DFM, assembly validation; about 50% CNC cost reduction |
+| 2 | [Robocon 25 Bionic Legged Robot](robocon/README.md) / [第 25 届仿生足式机器人](robocon/README.md) | WIP, pre-competition / 未完赛 | Deputy Team Lead; 40+ parts per leg, 4 shaft assemblies, 3 failure-driven iterations |
+| 3 | [Granary Inspection Robot](granary-inspection-robot/README.md) / [粮仓巡检机器人](granary-inspection-robot/README.md) | Prototype validated; competition ongoing / 首版已验证 | Mechanism comparison, drivetrain integration, prototype delivery and parametric screw CAD |
+| 4 | [Three-axis Pen Plotter](plotter/README.md) / [三自由度抬笔绘图仪](plotter/README.md) | Secondary development in progress / 二次开发中 | Publicly shared design reproduction; mechanics-electronics-control integration |
+| 5 | [3D Printer](3d-printer/README.md) / [3D 打印机](3d-printer/README.md) | Evidence pending / 待补证据 | Assembly, calibration, maintenance and FDM prototyping workflow |
+| 6 | [AI CAD Agent Experiments](ai-cad-agent/README.md) / [AI CAD Agent 实验](ai-cad-agent/README.md) | Early exploration / 早期探索 | Parametric geometry generation linked back to SolidWorks review |
 
-## Public Projects | 可公开项目
-
-| Project | Status | Focus |
-| --- | --- | --- |
-| [Granary Inspection Robot](granary-inspection-robot/README.md) / [粮仓巡检机器人](granary-inspection-robot/README.md) | Prototype validated; competition ongoing / 首版已验证，赛事进行中 | Screw propulsion, drivetrain, AI-assisted CAD; drivetrain diagram only |
-| [Plotter](plotter/README.md) / [绘图仪](plotter/README.md) | Secondary development in progress / 二次开发中 | Publicly shared DIY design reproduction, motion system, interface redesign |
-| [3D Printer](3d-printer/README.md) / [3D 打印机](3d-printer/README.md) | Needs cleanup / 待整理 | Machine building, calibration, manufacturing workflow |
-| [AI CAD Agent Experiments](ai-cad-agent/README.md) / [AI CAD Agent 实验](ai-cad-agent/README.md) | Early exploration / 早期探索 | LLM-assisted CAD, parametric geometry, manufacturing reports |
-
-## Competition / Confidential WIP | 竞赛与赛前保密项目
-
-| Project | Status | Publication Rule |
-| --- | --- | --- |
-| [Robocon 25 Bionic Legged Robot](robocon/README.md) / [第 25 届 Robocon 仿生足式机器人](robocon/README.md) | WIP, pre-competition / 未完赛 | Deputy team lead, leg mechanism; process only, no final geometry |
-| [RoboMaster / RM](robomaster-rm/README.md) / [RoboMaster / RM](robomaster-rm/README.md) | Contribution record published / 贡献记录已整理 | Hero chassis, DFM and contribution boundary |
-
-## How I Publish Hardware Work | 硬件项目公开原则
+## Publication Rules | 公开原则
 
 - Keep original CAD and team-sensitive files private until cleared. | 未确认前，不公开原始 CAD 和团队敏感文件。
-- Prefer photos, simplified diagrams, exported STEP/STL, and design notes. | 优先公开照片、简化图、STEP/STL 输出和设计记录。
-- Credit open-source projects, vendor CAD, and teammate modules clearly. | 清楚标注开源项目、商品件模型和队友模块。
-- Document failures and iteration, not only final renders. | 记录失败和迭代，而不只放最终渲染图。
+- Credit open-source projects, vendor CAD and teammate modules clearly. | 清楚标注公开参考、商品件模型和队友模块。
+- Document decisions, failures and iteration instead of showing only final renders. | 记录设计取舍、失败和迭代，而不只展示成品。
+- Do not rank placeholders above projects with reviewable evidence. | 缺少证据的占位项目不排在完整项目之前。
 
+[Back to main portfolio](../README.md)
