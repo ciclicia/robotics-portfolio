@@ -4,7 +4,7 @@
 **Team:** 沈阳化工大学“共心筑梦”战队<br>
 **Role:** Infantry mechanical member, later Hero Robot Lead
 
-![Hero robot chassis](../../assets/robomaster/hero-chassis.jpg)
+![Hero robot chassis](assets/hero-chassis.jpg)
 
 ## My Contribution | 我的贡献
 
@@ -17,6 +17,19 @@
 
 - 通过面向加工的结构修改，使关键 CNC 零件加工成本降低约 50%。
 - 完成可继续迭代的底盘方案和文档移交，方案在同一赛季后续参赛阶段继续沿用。
+
+## Same-season Version Comparison | 同赛季版本差异
+
+| 本人参与研发阶段 | 离队后的正式参赛阶段 |
+|---|---|
+| ![Hero robot during my development stage](assets/hero-v1.jpg) | ![Team 3V3 lineup during the later competition stage](assets/team-3v3.jpg) |
+| 本人参与机械研发、整车装配与验证的英雄机器人阶段版本。 | 团队在同一赛季后续正式比赛中的 3V3 阵容，用于展示外观、集成完成度及后续迭代差异。 |
+
+两张图不是“改前/改后性能证明”，也不表示右图全部结构由本人完成。右图中离队后的新增设计、装配和赛场调试属于后续队员贡献；这里保留对比，是为了让读者看清本人交付方案与最终参赛形态之间的连续性和差异。
+
+### Development Detail | 研发阶段细节
+
+![Hero robot development detail](assets/hero-v1-detail.jpg)
 
 ## Contribution Boundary | 贡献边界
 

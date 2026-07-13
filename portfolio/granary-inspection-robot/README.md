@@ -63,7 +63,7 @@ Geared DC motor
 -> 左右串联螺杆组
 ```
 
-![Power transmission diagram](../../T型动力传输方框图.png)
+![Power transmission diagram](drivetrain-diagram.png)
 
 Design decisions | 设计取舍：
 
@@ -78,7 +78,7 @@ The screw module is the core mechanism. Early concepts were difficult to model d
 
 螺杆模块是核心机构。早期在 SolidWorks 中直接建可编辑变螺距几何较困难，因此使用 CadQuery/OpenCascade 生成 STEP 实体，再导入 SolidWorks 继续检查和装配。
 
-[View screw generator notes | 查看螺杆生成器说明](../../grain_screw_concept/README.md)
+[View screw generator notes | 查看螺杆生成器说明](grain_screw_concept/README.md)
 
 | Parameter | Value |
 | --- | ---: |
@@ -152,9 +152,9 @@ This is not a full CAD agent yet, but it is a practical first step toward AI-ass
 | Asset | Path |
 | --- | --- |
 | Main design notes / 主要设计说明 | `../../机械设计文档.txt` |
-| Power transmission diagram / 动力传输图 | `../../T型动力传输方框图.png` |
-| Screw generator / 螺杆生成器 | `../../grain_screw_concept/` |
-| Generated STEP concept / 生成 STEP 概念件 | `../../grain_screw_concept/grain_screw_concept_v3.step` |
+| Power transmission diagram / 动力传输图 | `drivetrain-diagram.png` |
+| Screw generator / 螺杆生成器 | `grain_screw_concept/` |
+| Generated STEP concept / 生成 STEP 概念件 | `grain_screw_concept/grain_screw_concept_v3.step` |
 
 ## Next Iterations | 后续迭代
 

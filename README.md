@@ -28,7 +28,7 @@ Mechanical engineering undergraduate building robots and productivity tools from
 
 ### Granary Inspection Robot
 
-![T-bevel drivetrain diagram](T型动力传输方框图.png)
+![T-bevel drivetrain diagram](portfolio/granary-inspection-robot/drivetrain-diagram.png)
 
 面向松散粮食颗粒环境，完成多构型调研、四螺杆推进、双电机锥齿轮传动、钣金机架与部件集成，并尝试使用 CadQuery/OpenCascade 生成参数化螺杆几何，再返回 SolidWorks 审查。赛前公开材料仅保留动力方框图，不展示整机和关键结构照片。
 
@@ -36,7 +36,7 @@ Mechanical engineering undergraduate building robots and productivity tools from
 
 ### RoboMaster Hero Robot
 
-![RoboMaster hero chassis](assets/robomaster/hero-chassis.jpg)
+![RoboMaster hero chassis](portfolio/robomaster-rm/assets/hero-chassis.jpg)
 
 从步兵机械设计转任英雄兵种负责人，负责底盘传动、避震、模块化结构、装配验证和技术移交。本人参加同赛季前期备赛，离队后未参加正式比赛；团队后续成绩不列作个人荣誉。
 

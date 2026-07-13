@@ -12,9 +12,9 @@ This page documents experiments in using AI tools to support mechanical design a
 
 ## Current Example | 当前例子
 
-[Grain screw generator notes](../../grain_screw_concept/README.md)
+[Grain screw generator notes](../granary-inspection-robot/grain_screw_concept/README.md)
 
-[粮仓螺杆生成器说明](../../grain_screw_concept/README.md)
+[粮仓螺杆生成器说明](../granary-inspection-robot/grain_screw_concept/README.md)
 
 Workflow:
 
