@@ -31,6 +31,21 @@
 
 ![Hero robot development detail](assets/hero-v1-detail.jpg)
 
+## Reference and Adaptation
+
+**Reference source:** `RM2024-吉林大学-TARS_Go战队-机械设计开源-英雄机器人`.
+
+The Hero Robot development used this public mechanical design as a reference baseline. It is not presented here as a wholly original robot. My work focused on adapting and integrating the relevant mechanisms for our team's robot, including the synchronous-belt-driven Yaw axis, suspension layout, module interfaces, whole-robot assembly, validation, and development coordination. Public materials distinguish the reference design, my modifications, and subsequent team contributions.
+
+### Adaptation Evidence
+
+| Underbody and whole-robot integration | Suspension arrangement | Yaw synchronous-belt transmission |
+|---|---|---|
+| ![Hero robot underbody](assets/hero-underbody.png) | ![Hero robot suspension detail](assets/hero-suspension-detail.png) | ![Hero robot Yaw belt detail](assets/hero-yaw-belt-detail.png) |
+| Bottom-side view used to review drivetrain, installation interfaces, and packaging. | Suspension module packaging and interface layout. | Belt-drive packaging and support structure for the Yaw axis. |
+
+![Hero robot integrated view](assets/hero-integrated-view.png)
+
 ## Contribution Boundary | 贡献边界
 
 本人参与 RoboMaster 2026 赛季前期备赛，离队后未参加正式比赛。英雄机器人后来获得“RoboMaster 2026 机甲大师高校联盟赛机器人竞技奖 3V3 对抗赛－英雄机器人二等奖”。该结果仅用于说明方案延续和团队后续表现，不列作个人荣誉。
