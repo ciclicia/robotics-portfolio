@@ -56,4 +56,18 @@
 - 原作者正式发布页及许可证（找到后补充）
 - 二次应用测试结果
 
+## Physical Build and Application Exploration
+
+| Assembled machine | Controller and wiring |
+|---|---|
+| ![Assembled CoreXY machine](assets/plotter-assembled-machine.jpg) | ![Controller and wiring](assets/plotter-controller-wiring.jpg) |
+| Completed physical assembly of the CoreXY platform. | Motion-control board, drivers, wiring, and power integration during system debugging. |
+
+| Laser-module adaptation | Engraving output |
+|---|---|
+| ![Laser-module adaptation](assets/plotter-laser-adaptation.jpg) | ![Laser engraving output](assets/plotter-laser-output.jpg) |
+| Tool-head adaptation explored after the base machine was reproduced. | A physical output from the laser-module application exploration. |
+
+These photos document a working physical system rather than a CAD-only reproduction. The laser-module work is recorded as an application exploration; it does not change the stated attribution of the original CoreXY mechanism and control package.
+
 [Back to portfolio](../../README.md)
