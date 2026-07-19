@@ -1,6 +1,6 @@
 # Robocon 25 Bionic Legged Robot | 第 25 届 Robocon 仿生足式机器人
 
-> Public-safe project record. The obstacle race has concluded with a National Second Prize; exact geometry, dimensions and team-owned modules remain private.
+> Public-safe project record. The obstacle race concluded with a National Second Prize and the Task Race with a National Third Prize; exact geometry, dimensions and team-owned modules remain private.
 
 **Period:** 2025.12-2026.07<br>
 **Team:** 沈阳化工大学-仿生足式机器人挑战赛-2-队<br>
@@ -12,7 +12,7 @@
 
 ## Competition Result | 赛事成绩
 
-随沈阳化工大学-仿生足式机器人挑战赛-2-队参加第二十五届全国大学生机器人大赛 ROBOCON 仿生足式机器人挑战赛障碍赛，获得**国家二等奖**。本人担任副队长并负责腿部结构设计。
+随沈阳化工大学-仿生足式机器人挑战赛-2-队参加第二十五届全国大学生机器人大赛 ROBOCON 仿生足式机器人挑战赛，障碍赛获得**国家二等奖**，任务赛获得**国家三等奖**。本人担任副队长并负责腿部结构设计。
 
 ## My Contribution | 我的贡献
 
